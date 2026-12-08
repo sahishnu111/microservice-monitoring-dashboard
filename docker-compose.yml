@@ -18,6 +18,11 @@ services:
       - monitoring
 
   order-service:
+    logging:
+     driver: "json-file"
+     options:
+      max-size: "10m"
+      max-file: "3"
     build: ./services/order-service
     container_name: order-service
     ports:
