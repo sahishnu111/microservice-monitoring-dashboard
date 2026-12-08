@@ -24,6 +24,7 @@ docker compose up --build -d   # run detached
 docker compose logs -f         # follow logs
 docker compose down            # stop and remove containers
 docker compose down -v         # also delete Prometheus/Grafana data volumes
+docker compose ps              # Check container status and health
 ```
 
 ## Access URLs
