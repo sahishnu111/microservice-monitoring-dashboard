@@ -1,4 +1,5 @@
 """User Service - a simple FastAPI microservice instrumented with Prometheus metrics."""
+# User microservice for user data endpoints and monitoring metrics.
 
 import time
 
